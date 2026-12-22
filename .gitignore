@@ -1,0 +1,51 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment files (keep .env.example committed)
+.env
+.env.*
+!.env.example
+
+# Compiled binaries
+/app
+/app.exe
+/*.exe
+/*.test
+
+# Editor / tooling
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+
+# Dependencies and build output
+/node_modules
+/vendor
+/bootstrap/ssr
+/public/build
+/public/hot
+
+# Hot-reload (air) working directories
+/storage/framework/air
+/storage/framework/air-queue
+
+# Local database dumps and storage contents
+*.sqlite
+*.sqlite3
+*.dump
+/storage/app/private/*
+/storage/app/public/*
+!/storage/app/private/.gitignore
+!/storage/app/public/.gitignore
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+!/storage/framework/cache/.gitignore
+!/storage/framework/sessions/.gitignore
+!/storage/framework/views/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
